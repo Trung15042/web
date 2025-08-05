@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LocalBuddy | Du lịch, trải nghiệm và cuộc sống</title>
+    <link rel="stylesheet" href="css/new-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <!-- Logo của trang web: Đảm bảo đường dẫn đúng tới 'images/logo start up.png' -->
+            <a href="index.html" class="logo">
+                <img src="images/logo start up.png" alt="LocalBuddy Logo" class="logo-img">
+            </a>
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="homestays.html">Homestay</a></li>
+                    <li><a href="motorbikes.html">Xe máy</a></li>
+                    <li><a href="guides.html">Hướng dẫn viên</a></li>
+                    <!-- Đã cập nhật liên kết Liên hệ để trỏ về trang chủ và cuộn xuống phần liên hệ -->
+                    <li><a href="index.html#contact">Liên hệ</a></li>
+                </ul>
+                <div class="hamburger-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Menu (ẩn theo mặc định) -->
+    <nav class="mobile-nav">
+        <ul>
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="homestays.html">Homestay</a></li>
+            <li><a href="motorbikes.html">Xe máy</a></li>
+            <li><a href="guides.html">Hướng dẫn viên</a></li>
+            <!-- Đã cập nhật liên kết Liên hệ để trỏ về trang chủ và cuộn xuống phần liên hệ -->
+            <li><a href="index.html#contact">Liên hệ</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Hero Section - Ảnh bìa chính: Đảm bảo đường dẫn đúng tới 'images/bia.png' -->
+        <section class="hero" style="background-image: url('images/bia.png');">
+            <div class="hero-content container">
+                <h1 class="animate__animated animate__fadeInUp">"Việt Nam của bạn theo cách của bạn"</h1>
+                <p class="animate__animated animate__fadeInUp animate__delay-1s">Nơi bạn tìm thấy mọi dịch vụ du lịch hoàn hảo: homestay ấm cúng, xe máy tiện lợi và hướng dẫn viên nhiệt tình.</p>
+                <a href="#featured-services" class="cta-button animate__animated animate__fadeInUp animate__delay-2s">Khám phá ngay</a>
+            </div>
+        </section>
+
+        <!-- Featured Services Section -->
+        <section id="featured-services" class="featured-services section-padding">
+            <div class="container">
+                <h2 class="section-title">Dịch Vụ Nổi Bật</h2>
+                <div class="services-grid">
+                    <!-- Thẻ dịch vụ Homestay: Đã sửa đường dẫn ảnh -->
+                    <div class="service-card">
+                        <img src="images/home1.jpg" alt="Homestay">
+                        <div class="card-content">
+                            <h3>Cho thuê Homestay</h3>
+                            <p>Trải nghiệm văn hóa địa phương với các căn homestay ấm cúng và độc đáo.</p>
+                            <a href="homestays.html" class="btn">Tìm hiểu thêm</a>
+                        </div>
+                    </div>
+                    <!-- Thẻ dịch vụ Xe máy: Đã sửa đường dẫn ảnh -->
+                    <div class="service-card">
+                        <img src="images/Honda Air Blade 125.webp" alt="Xe máy">
+                        <div class="card-content">
+                            <h3>Cho thuê Xe máy</h3>
+                            <p>Tự do khám phá mọi ngóc ngách với dịch vụ cho thuê xe máy chất lượng cao.</p>
+                            <a href="motorbikes.html" class="btn">Tìm hiểu thêm</a>
+                        </div>
+                    </div>
+                    <!-- Thẻ dịch vụ Hướng dẫn viên: Đã sửa đường dẫn ảnh -->
+                    <div class="service-card">
+                        <img src="images/huongdan2.png" alt="Hướng dẫn viên">
+                        <div class="card-content">
+                            <h3>Hướng dẫn viên địa phương</h3>
+                            <p>Đồng hành cùng những người bạn địa phương để khám phá những điều thú vị nhất.</p>
+                            <a href="guides.html" class="btn">Tìm hiểu thêm</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section class="about-us section-padding bg-light">
+            <div class="container text-center">
+                <h2 class="section-title">Về Chúng Tôi</h2>
+                <p>LocalBuddy ra đời với sứ mệnh kết nối du khách với những trải nghiệm chân thực nhất. Chúng tôi tin rằng mỗi chuyến đi là một câu chuyện, và chúng tôi ở đây để giúp bạn viết nên câu chuyện của riêng mình.</p>
+                <p>Đội ngũ LocalBuddy luôn sẵn lòng hỗ trợ 24/7 để chuyến đi của bạn trở nên trọn vẹn và đáng nhớ.</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding">
+            <div class="container">
+                <h2 class="section-title text-center">Liên hệ với chúng tôi</h2>
+                <form id="contactForm" class="contact-form">
+                    <input type="text" name="name" placeholder="Tên của bạn" required>
+                    <input type="email" name="email" placeholder="Email của bạn" required>
+                    <textarea name="message" rows="5" placeholder="Nội dung tin nhắn" required></textarea>
+                    <button type="submit" class="btn">Gửi tin nhắn</button>
+                    <div id="formMessage" class="form-message"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <!-- Logo ở footer: Đảm bảo đường dẫn đúng tới 'images/logo start up.png' -->
+                    <img src="images/logo start up.png" alt="Logo LocalBuddy" class="logo-img">
+                    <h4>LocalBuddy</h4>
+                    <p>Địa chỉ: 123 Đường Du Lịch, Thành phố Hồ Chí Minh</p>
+                    <p>Email: contact@localbuddy.com</p>
+                    <p>Điện thoại: +84 901 234 567</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Liên kết nhanh</h4>
+                    <ul>
+                        <li><a href="index.html">Trang chủ</a></li>
+                        <li><a href="homestays.html">Homestay</a></li>
+                        <li><a href="motorbikes.html">Xe máy</a></li>
+                        <li><a href="guides.html">Hướng dẫn viên</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Theo dõi chúng tôi</h4>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2024 LocalBuddy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
